@@ -1,0 +1,16 @@
+Squirm — third-party notices
+=============================
+
+Squirm is first-party software licensed under AGPL-3.0-or-later. All art (the
+critters) and audio are procedural; there are no bundled media assets.
+
+Bundled components (derived from the production source maps):
+
+  @ben-gy/game-engine   AGPL-3.0-or-later   https://github.com/ben-gy/gh-game-engine
+  trystero              MIT                 https://github.com/dmotz/trystero
+  @noble/secp256k1      MIT                 https://github.com/paulmillr/noble-secp256k1
+
+trystero and @noble/secp256k1 (MIT) power the optional peer-to-peer multiplayer
+signalling. Full notices: see THIRD-PARTY-NOTICES.md in the source repository.
+
+Anonymous, cookie-less page views via Cloudflare Web Analytics. No other tracking.
